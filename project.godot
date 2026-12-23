@@ -1,0 +1,22 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/name="Editor Viewport Bookmark"
+config/description="Editor tool for adding points in a 3D or 2D scene to jump the view port to for easier scene editing"
+config/version="0.1"
+config/tags=PackedStringArray("plugin")
+config/features=PackedStringArray("4.7")
+config/icon="uid://cbp711byf8uag"
+
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/Editor-Viewport-Bookmark/plugin.cfg")
