@@ -1,11 +1,10 @@
 # Editor Viewport Bookmark
 
-![Editor Viewport Bookmark](icon.svg)
-
 A docked editor plugin for **Godot 4.7** (non-mono build, GDScript only) that saves named camera points inside a scene — each point stores the position and rotation of an editor viewport camera (or the global canvas transform for the 2D view) plus a free-text note explaining why it exists, e.g. *"hero shot framing"* or *"lighting check angle"*.
 
 It is an editor tool only — it never touches gameplay code, and it never writes to your `.tscn` file. Points are stored per scene in a dedicated, git-ignored folder.
 
+![[Screenshot1.png]]
 ## Features
 
 - **Docked panel** — a custom `EditorDock` (left-upper default slot, vertical/floating layouts) with collapsible sections so the points list can expand to fill the panel.
