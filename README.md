@@ -4,7 +4,8 @@ A docked editor plugin for **Godot 4.7** (non-mono build, GDScript only) that sa
 
 It is an editor tool only — it never touches gameplay code, and it never writes to your `.tscn` file. Points are stored per scene in a dedicated, git-ignored folder.
 
-![[Screenshot1.png]]
+![Editor Viewport Bookmark — plugin panel showing the 2D View target with a saved point](Screenshot1.png)
+
 ## Features
 
 - **Docked panel** — a custom `EditorDock` (left-upper default slot, vertical/floating layouts) with collapsible sections so the points list can expand to fill the panel.
